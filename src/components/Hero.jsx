@@ -1,5 +1,6 @@
 import React from 'react';
 import { ShieldCheck, ArrowDown, Star, Sparkles } from 'lucide-react';
+import heroProductImg from '../assets/hero-product.png';
 
 const Hero = ({ onOrderClick }) => {
   return (
@@ -62,7 +63,7 @@ const Hero = ({ onOrderClick }) => {
           <div className="hero-image fade-in-up" style={{ flex: '1 1 400px', animationDelay: '0.2s', position: 'relative' }}>
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(255,255,255,0) 50%, rgba(253,251,247,0.8) 100%)', zIndex: 1, pointerEvents: 'none' }}></div>
             <img
-              src="/src/assets/hero-product.png"
+              src={heroProductImg}
               alt="عشبة راحة القولون تيزان زان"
               className="float-anim"
               style={{ width: '100%', maxWidth: '480px', margin: '0 auto', display: 'block', filter: 'drop-shadow(0 20px 30px rgba(42,76,54,0.15))' }}
